@@ -1,0 +1,15 @@
+#include<stdio.h>
+
+void multiply(int a, int b)
+{
+   int value = a*b;
+    printf("The value is : %d ",value );
+}
+int main ()
+{
+    int x= 4, y=7;
+    multiply(x,y);
+
+    return 0;
+
+}
